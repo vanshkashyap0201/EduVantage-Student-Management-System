@@ -81,16 +81,8 @@ export const Login = () => {
 
             // Redirect according to the user's role.
             switch (user.role) {
-                case "Admin":
-                    navigate("/admin-dashboard", { replace: true });
-                    break;
-
-                case "Teacher":
-                    navigate("/teacher-dashboard", { replace: true });
-                    break;
-
-                case "Student":
-                    navigate("/student-dashboard", { replace: true });
+                case "Admin" || "Teacher" || "Student":
+                    navigate("/", { replace: true });
                     break;
 
                 default:

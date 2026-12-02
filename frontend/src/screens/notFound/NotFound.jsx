@@ -1,7 +1,9 @@
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { Container, Row, Col, Button, Card } from "react-bootstrap";
 
 export const NotFound = () => {
+  const navigate = useNavigate();
+
   return (
     <Container fluid className="min-vh-100 d-flex align-items-center justify-content-center">
       <Row className="w-100 justify-content-center">
@@ -22,12 +24,11 @@ export const NotFound = () => {
               </Card.Text>
 
               <Button
-                as={Link}
-                to="/"
+                onClick={() => navigate(-1)}
                 variant="primary"
                 className="px-4"
               >
-                Back to Dashboard
+                Back
               </Button>
             </Card.Body>
           </Card>

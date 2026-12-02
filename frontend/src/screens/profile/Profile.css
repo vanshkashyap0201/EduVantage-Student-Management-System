@@ -1,0 +1,272 @@
+/* ==============================
+   Main Profile Page
+================================= */
+
+.profile-page {
+    padding: 24px;
+    min-height: 100%;
+    background: #f5f7fc;
+}
+
+/* ==============================
+   Main Profile Card
+================================= */
+
+.profile-page .profile-card {
+    width: 100%;
+    background: #ffffff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(30, 55, 90, 0.07);
+}
+
+.profile-page .profile-card>.card-body {
+    padding: 24px !important;
+}
+
+/* ==============================
+   Left Profile Section
+================================= */
+
+.profile-page .profile-sidebar {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: transparent;
+    border: none;
+    padding: 10px;
+}
+
+/* Profile Image */
+
+.profile-page img.profile-avatar {
+    display: block;
+    width: 175px !important;
+    height: 175px !important;
+    max-width: 175px !important;
+    object-fit: cover;
+    border-radius: 50% !important;
+    border: 5px solid #e5efff;
+    margin: 5px auto 25px;
+}
+
+/* ==============================
+   Account Details
+================================= */
+
+.profile-page .account-details {
+    width: 100%;
+    background: #edf3ff !important;
+    border: none;
+    border-radius: 10px;
+}
+
+.profile-page .account-details .card-body {
+    padding: 18px !important;
+}
+
+.profile-page .account-title {
+    color: #19345e;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+/* Account Items */
+
+.profile-page .account-item {
+    align-items: flex-start;
+    margin-bottom: 18px;
+    color: #263c5d;
+}
+
+.profile-page .account-item:last-child {
+    margin-bottom: 0;
+}
+
+.profile-page .account-icon {
+    font-size: 17px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.profile-page .account-item span {
+    display: block;
+    font-size: 12px;
+    color: #68778d;
+    margin-bottom: 4px;
+}
+
+.profile-page .account-item p {
+    font-size: 13px;
+    font-weight: 500;
+    color: #172b4d;
+    margin: 0;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+/* Role Badge */
+
+.profile-page .account-item .badge {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 5px 9px;
+    border-radius: 5px;
+}
+
+/* ==============================
+   Right Personal Information
+================================= */
+
+.profile-page .personal-section {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    padding: 10px 5px;
+}
+
+/* Section Headings */
+
+.profile-page .section-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #19345e;
+    font-size: 18px;
+    font-weight: 700;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e3e8f0;
+}
+
+.profile-page .section-heading svg {
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+/* ==============================
+   Personal Information Fields
+================================= */
+
+.profile-page .profile-fields {
+    margin-bottom: 30px;
+}
+
+.profile-page .profile-fields label {
+    display: block;
+    color: #26364f;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.profile-page .field-value {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 40px;
+    padding: 9px 14px;
+    background: #f0f3f8 !important;
+    border: none;
+    border-radius: 7px;
+    color: #26364f;
+    font-size: 14px;
+}
+
+/* ==============================
+   Address Section
+================================= */
+
+.profile-page .address-heading {
+    margin-bottom: 12px;
+}
+
+.profile-page .address-value {
+    width: 100%;
+    background: #f0f3f8 !important;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 18px;
+    color: #26364f;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   Tablet Responsive
+================================= */
+
+@media (max-width: 991px) {
+
+    .profile-page .profile-avatar {
+        width: 145px !important;
+        height: 145px !important;
+        max-width: 145px !important;
+    }
+
+    .profile-page .account-details .card-body {
+        padding: 14px !important;
+    }
+
+    .profile-page .section-heading {
+        font-size: 16px;
+    }
+
+}
+
+/* ==============================
+   Mobile Responsive
+================================= */
+
+@media (max-width: 767px) {
+
+    .profile-page {
+        padding: 15px;
+    }
+
+    .profile-page .profile-card>.card-body {
+        padding: 15px !important;
+    }
+
+    .profile-page .profile-sidebar {
+        border-bottom: 1px solid #e9edf5;
+        padding-bottom: 25px;
+    }
+
+    .profile-page img.profile-avatar {
+        width: 150px !important;
+        height: 150px !important;
+        max-width: 150px !important;
+        margin-bottom: 20px;
+    }
+
+    .profile-page .account-details {
+        max-width: 400px;
+    }
+
+    .profile-page .personal-section {
+        padding: 10px 0;
+    }
+
+    .profile-page .profile-fields label {
+        margin-bottom: 4px;
+    }
+
+    .profile-page .profile-fields .col-sm-3,
+    .profile-page .profile-fields .col-sm-9 {
+        width: 100%;
+    }
+
+    .profile-page .section-heading {
+        font-size: 16px;
+    }
+
+    .profile-page .address-value {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+}

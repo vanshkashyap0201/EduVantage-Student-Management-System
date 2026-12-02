@@ -48,7 +48,7 @@ export const AdminDashboard = () => {
             description: "Students registered",
             icon: <FaUsers />,
             className: "students-card",
-            path: "/admin/students",
+            path: "/students",
         },
         {
             title: "TOTAL TEACHERS",
@@ -56,7 +56,7 @@ export const AdminDashboard = () => {
             description: "Teachers registered",
             icon: <FaChalkboardTeacher />,
             className: "teachers-card",
-            path: "/admin/teachers",
+            path: "/teachers",
         },
         {
             title: "TOTAL COURSES",
@@ -64,7 +64,7 @@ export const AdminDashboard = () => {
             description: "Courses available",
             icon: <FaBook />,
             className: "courses-card",
-            path: "/admin/courses",
+            path: "/courses",
         },
         {
             title: "TOTAL DEPARTMENTS",
@@ -72,7 +72,7 @@ export const AdminDashboard = () => {
             description: "Departments available",
             icon: <FaBuilding />,
             className: "departments-card",
-            path: "/admin/departments",
+            path: "/departments",
         },
         {
             title: "ACTIVE STUDENTS",
@@ -96,12 +96,12 @@ export const AdminDashboard = () => {
         {
             title: "Add Student",
             icon: <FaUserPlus />,
-            path: "/admin/students/add"
+            path: "/students/add"
         },
         {
             title: "Add Teacher",
             icon: <FaChalkboardTeacher />,
-            path: "/admin/teachers/add"
+            path: "/teachers/add"
         },
         {
             title: "Mark Attendance",
