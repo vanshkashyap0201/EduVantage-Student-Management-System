@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Routes, Route, Outlet, Navigate } from "react-router-dom";
 import { HomeRedirect } from "./components/Redirect/HomeRedirect.jsx";
-import Profile from "./screens/Profile/Profile.jsx";
+import Profile from "./screens/profile/Profile.jsx";
 
 import { AdminDashboard } from "./screens/Panels/adminDashboard";
 import { AddStudent } from "./screens/student/addStudent";

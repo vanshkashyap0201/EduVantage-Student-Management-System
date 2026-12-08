@@ -39,19 +39,24 @@ const Profile = () => {
     const address = profile.address;
 
     const personalDetails = [
-        { label: "Name", value: profile.name },
-        { label: "Gender", value: profile.gender },
-        { label: "Date of Birth", value: profile.dateOfBirth },
-        { label: "Nationality", value: profile.nationality },
-        { label: "Phone", value: profile.phone }
+        { label: "Name", value: profile.name || "N/A" },
+        { label: "Gender", value: profile.gender || "N/A" },
+        { label: "Date of Birth", value: profile.dateOfBirth || "N/A" },
+        { label: "Nationality", value: profile.nationality || "N/A" },
+        { label: "Phone", value: profile.phone || "N/A" }
     ];
 
     return (
         <>
+            <BackButton />
+
             <Container fluid className="profile-page">
-                <BackButton />
+
                 {/* Page Heading */}
-                <Heading title="My Profile" description="View and manage your personal information" />
+                <Heading
+                    title="My Profile"
+                    description="View and manage your personal information"
+                />
 
                 {/* Main Profile Card */}
                 <Row>
@@ -66,7 +71,7 @@ const Profile = () => {
                                         <Card className="profile-sidebar border-0">
 
                                             <Image
-                                                src={profile.photo}
+                                                src={profile.photo || "https://i.pravatar.cc/300?img=12"}
                                                 alt="Profile"
                                                 roundedCircle
                                                 className="profile-avatar"
@@ -86,7 +91,7 @@ const Profile = () => {
                                                         </Col>
                                                         <Col>
                                                             <span>Email</span>
-                                                            <p>{profile.email}</p>
+                                                            <p>{profile.email || "N/A"}</p>
                                                         </Col>
                                                     </Row>
 
@@ -97,8 +102,8 @@ const Profile = () => {
                                                         <Col>
                                                             <span>Role</span>
                                                             <p>
-                                                                <Badge bg="primary">
-                                                                    {profile.role}
+                                                                <Badge className="role-badge">
+                                                                    {profile.role || "N/A"}
                                                                 </Badge>
                                                             </p>
                                                         </Col>
@@ -110,7 +115,7 @@ const Profile = () => {
                                                         </Col>
                                                         <Col>
                                                             <span>Joined On</span>
-                                                            <p>{profile.joinedOn}</p>
+                                                            <p>{profile.joinedOn || "N/A"}</p>
                                                         </Col>
                                                     </Row>
 
@@ -140,7 +145,7 @@ const Profile = () => {
                                                                     <label>{item.label}</label>
                                                                 </Col>
 
-                                                                <Col sm={9}>
+                                                                <Col sm={8}>
                                                                     <Card className="field-value border-0">
                                                                         {item.value}
                                                                     </Card>
@@ -158,9 +163,13 @@ const Profile = () => {
                                                 </Card.Title>
 
                                                 <Card className="address-value border-0">
-                                                    House No: {address.houseNo}, {address.street},{" "}
-                                                    {address.area}, {address.city}, {address.state} -{" "}
-                                                    {address.pincode}, {address.country}
+                                                    House No: {address.houseNo || "N/A"},{" "}
+                                                    {address.street || "N/A"},{" "}
+                                                    {address.area || "N/A"},{" "}
+                                                    {address.city || "N/A"},{" "}
+                                                    {address.state || "N/A"} -{" "}
+                                                    {address.pincode || "N/A"},{" "}
+                                                    {address.country || "N/A"}
                                                 </Card>
 
                                             </Card.Body>
