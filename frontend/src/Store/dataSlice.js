@@ -4,6 +4,7 @@ const initialState = {
     students: [],
     teachers: [],
     users: [],
+    profile: {},
 };
 
 const dataSlice = createSlice({
@@ -23,6 +24,9 @@ const dataSlice = createSlice({
         setUsers: (state, action) => {
             state.users = action.payload;
         },
+        setProfile: (state, action) => {
+            state.profile = action.payload;
+        },
     },
 });
 
@@ -30,6 +34,7 @@ export const {
     setStudents,
     setTeachers,
     setUsers,
+    setProfile
 } = dataSlice.actions;
 
 export default dataSlice.reducer;

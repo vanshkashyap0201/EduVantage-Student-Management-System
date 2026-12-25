@@ -15,6 +15,7 @@ connectDB();
 app.use("/students", require("./routes/studentRoutes"));
 app.use("/teachers", require("./routes/teacherRoutes"));
 app.use("/users", require("./routes/userRoutes"));
+app.use("/profile",require("./routes/profileRoutes"))
 
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Routes, Route, Outlet, Navigate } from "react-router-dom";
 import { HomeRedirect } from "./components/Redirect/HomeRedirect.jsx";
-import Profile from "./screens/profile/Profile.jsx";
+import Profile from "./screens/Profile/Profile.jsx";
 
 import { AdminDashboard } from "./screens/Panels/adminDashboard";
 import { AddStudent } from "./screens/student/addStudent";
@@ -63,7 +63,14 @@ function App() {
 
           {/* student only */}
           <Route element={<ProtectedRoute allowedRoles={["Student"]} />}>
-            <Route path="/" element={<StudentDashboard />} />
+            <Route path="/" element={<h1>Student</h1>} />
+          </Route>
+
+          {/* teacher only */}
+          <Route element={<ProtectedRoute allowedRoles={["Teacher"]} />}>
+            <Route path="/" element={<h1>Teacher</h1>} />
+            <Route path="/students" element={<StudentList />} />
+            <Route path="/students/add" element={<AddStudent />} />
           </Route>
 
           {/* All Users */}

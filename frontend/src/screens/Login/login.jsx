@@ -80,15 +80,18 @@ export const Login = () => {
             );
 
             // Redirect according to the user's role.
-            switch (user.role) {
-                case "Admin" || "Teacher" || "Student":
-                    navigate("/", { replace: true });
-                    break;
+            // Redirect according to the user's role.
+switch (user.role) {
+    case "Admin":
+    case "Teacher":
+    case "Student":
+        navigate("/", { replace: true });
+        break;
 
-                default:
-                    dispatch({ type: "auth/logout" });
-                    alert("Invalid user role.");
-            }
+    default:
+        dispatch({ type: "auth/logout" });
+        alert("Invalid user role.");
+}
         } catch (error) {
             if (error.name === "ValidationError") {
                 const newErrors = {};

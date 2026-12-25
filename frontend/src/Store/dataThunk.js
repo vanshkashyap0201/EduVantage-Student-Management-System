@@ -6,10 +6,11 @@ import {
     getTeachers,
     createTeacher,
     deleteTeacher,
-    deleteTeachers
+    deleteTeachers,
+    getProfile
 } from "../services/api";
 
-import { setStudents, setTeachers } from "./dataSlice";
+import { setStudents, setTeachers, setProfile } from "./dataSlice";
 
 // Student-------------------------------------------------------------------------------------
 
@@ -172,6 +173,23 @@ export const removeTeachers = (teacherIds) => {
         } catch (e) {
             console.log("Error during deleting teachers:", e);
             throw e;
+        }
+    };
+};
+
+// Profile-------------------------------------------------------------------------------------
+
+// Fetching Profile Data
+export const fetchProfileData = () => {
+    return async (dispatch) => {
+        try {
+            const result = await getProfile();
+
+            dispatch(setProfile(result.data.profile));
+
+        } catch (error) {
+            console.error("Error during fetching profile:", error);
+            throw error;
         }
     };
 };

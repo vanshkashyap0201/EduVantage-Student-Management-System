@@ -57,6 +57,11 @@ export const deleteTeachers = (teacherIds) =>
 // Users
 export const getUsers = () => API.get("/users");
 
+// Fetch Profile
+export const getProfile = () => {
+    return API.get("/profile");
+};
+
 export const loginUser = (values) =>
     API.post("/users/login", values);
 

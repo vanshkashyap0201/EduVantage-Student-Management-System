@@ -1,6 +1,6 @@
 import {
     FaTachometerAlt, FaUsers, FaChalkboardTeacher, FaBook, FaBuilding, FaClipboardCheck, FaMoneyBillWave,
-    FaDesktop, FaBullhorn, FaChartLine, FaCog, FaSignOutAlt, FaGraduationCap, FaChevronLeft,
+    FaDesktop, FaBullhorn, FaChartLine, FaCog, FaSignOutAlt, FaGraduationCap, FaChevronLeft, FaUserCircle
 } from "react-icons/fa";
 import { NavLink, useNavigate } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
@@ -80,11 +80,11 @@ export const Sidebar = ({ collapsed, setCollapsed }) => {
         //     icon: <FaChartLine />,
         //     path: "/reports",
         // },
-        // {
-        //     name: "Settings",
-        //     icon: <FaCog />,
-        //     path: "/settings",
-        // },
+        {
+            name: "Profile",
+            icon: <FaUserCircle />,
+            path: "/profile",
+        },
     ]
 
     const teacherMenu = [
@@ -98,6 +98,11 @@ export const Sidebar = ({ collapsed, setCollapsed }) => {
             icon: <FaUsers />,
             path: "/students",
         },
+        {
+            name: "Profile",
+            icon: <FaUserCircle />,
+            path: "/profile",
+        },
     ]
 
     const studentMenu = [
@@ -105,6 +110,11 @@ export const Sidebar = ({ collapsed, setCollapsed }) => {
             name: "Dashboard",
             icon: <FaTachometerAlt />,
             path: "/",
+        },
+        {
+            name: "Profile",
+            icon: <FaUserCircle />,
+            path: "/profile",
         },
     ]
 
